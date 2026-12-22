@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Gabriella!
 
-<!--
-**gabriellabruzos/gabriellabruzos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Business Analytics and Information Systems student at the University of South Florida with a passion for technology, data, and problem-solving. I'm currently exploring different areas of tech, with a growing interest in artificial intelligence and its real-world applications. I'm eager to develop my technical skills and apply them to solving real-world business problems.
 
-Here are some ideas to get you started:
+## Currently Learning
+- SQL
+- Microsoft Excel
+- Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+- Data Analytics
+- Business Intelligence
+- Analytics Engineering
+- Data Engineering
+- Data Science
+
+## Projects
+Currently developing my first real-world data analytics
+portfolio project.
