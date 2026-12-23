@@ -13,6 +13,7 @@ I'm a Business Analytics and Information Systems student at the University of So
 - Analytics Engineering
 - Data Engineering
 - Data Science
+- Software Development
 
 ## Projects
 Currently developing my first real-world data analytics
