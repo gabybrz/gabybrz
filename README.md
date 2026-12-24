@@ -16,4 +16,4 @@ I'm a Business Analytics and Information Systems student at the University of So
 - Software Development
 
 ## Projects
-Currently developing a revenue analytics system for an independent barber using Excel, SQL, and Power BI. The Excel prototype is complete.
+Currently developing a revenue analytics system for a high-income barber who receives payments across multiple platforms and struggles to track his overall earnings. The project aims to centralize payment data, automate revenue tracking, and provide actionable financial insights using Excel, SQL, and Power BI. The Excel prototype is complete.
