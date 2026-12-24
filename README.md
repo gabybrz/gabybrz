@@ -16,5 +16,4 @@ I'm a Business Analytics and Information Systems student at the University of So
 - Software Development
 
 ## Projects
-Currently developing my first real-world data analytics
-portfolio project.
+Currently developing a revenue analytics system for an independent barber using Excel, SQL, and Power BI. The Excel prototype is complete.
